@@ -6,8 +6,8 @@ A sleek, modern Spotify desktop widget for Windows designed from scratch in Figm
 
 ## 📸 Preview
 
-<!-- Replace the image link below with a screenshot or GIF of your widget -->
-![Widget Preview](assets/preview.png)
+<img width="608" height="256" alt="image" src="https://github.com/user-attachments/assets/9eb80099-ffb7-4531-ae2f-873fc763ea86" />
+
 
 ---
 
