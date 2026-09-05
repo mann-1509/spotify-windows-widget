@@ -1,0 +1,16 @@
+{
+  "name": "pc-music-widget",
+  "version": "1.0.0",
+  "description": "A Spotify desktop music widget",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^37.2.6"
+  },
+  "allowScripts": {
+    "electron@37.10.3": true,
+    "get-windows@9.3.0": true
+  }
+}

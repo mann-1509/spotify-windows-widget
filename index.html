@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PC Music Widget</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <!-- ==========================================
+         MAIN WIDGET
+         ========================================== -->
+
+    <div class="widget" id="widget">
+
+
+        <!-- ==========================================
+             IDLE STATE — TIGER TAPESTRY
+             Shown full-bleed until a track is loaded.
+             ========================================== -->
+
+        <div class="idle-art" id="idle-art">
+            <img src="assets/tiger-tapestry.jpg" alt="">
+        </div>
+
+
+        <!-- ==========================================
+             SPOTIFY LOGIN
+             Stays visible in both states.
+             ========================================== -->
+
+        <button id="spotify-login" class="spotify-button">
+            Connect Spotify
+        </button>
+
+
+        <!-- ==========================================
+             ACTIVE STATE — PLAYER UI
+             Shown once a track is loaded.
+             ========================================== -->
+
+        <div class="player-ui" id="player-ui">
+
+
+            <!-- Faded cassette background texture -->
+
+            <img class="cassette-bg" src="assets/cassette.png" alt="">
+
+
+            <!-- ==========================================
+                 MUSIC INFORMATION
+                 ========================================== -->
+
+            <div class="music-info">
+
+                <div class="song-name" id="song-name">
+                    No song playing
+                </div>
+
+                <div class="artist-name" id="artist-name">
+                    Connect Spotify
+                </div>
+
+            </div>
+
+
+            <!-- ==========================================
+                 CONTROLS
+                 ========================================== -->
+
+            <div class="controls">
+
+                <button id="previous" class="control" aria-label="Previous song">
+                    <svg viewBox="0 0 24 24">
+                        <rect x="5" y="6" width="2" height="12" />
+                        <path d="M18 6v12L8 12z" />
+                    </svg>
+                </button>
+
+                <button id="play" class="control play" aria-label="Play">
+                    <svg id="play-icon" viewBox="0 0 24 24">
+                        <path id="play-icon-path" d="M8 5v14l11-7z" />
+                    </svg>
+                </button>
+
+                <button id="next" class="control" aria-label="Next song">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M6 6v12l10-6z" />
+                        <rect x="17" y="6" width="2" height="12" />
+                    </svg>
+                </button>
+
+            </div>
+
+
+            <!-- ==========================================
+                 VINYL DISC / ALBUM ART
+                 ========================================== -->
+
+            <div class="vinyl-wrap">
+
+                <div class="vinyl" id="vinyl">
+
+                    <img class="vinyl-ring" src="assets/vinyl.png" alt="">
+
+                    <img id="album-art" class="album-art" src="assets/vinyl.png" alt="Album artwork">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ==========================================
+         SPOTIFY LOGIC
+         ========================================== -->
+
+    <script src="spotify.js"></script>
+
+
+    <!-- ==========================================
+         WIDGET LOGIC
+         ========================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

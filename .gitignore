@@ -1,0 +1,5 @@
+# Installed dependencies — reproducible from package-lock.json
+node_modules/
+
+# Local Freebuff application state
+.freebuff/
