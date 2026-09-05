@@ -3,3 +3,6 @@ node_modules/
 
 # Local Freebuff application state
 .freebuff/
+
+# Locally supplied Spotify credentials
+config.json
